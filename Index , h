@@ -1,0 +1,168 @@
+
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+    <div class="flower">
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
+
+        <h2>Lavender</h2>
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500" alt="Lavender">
+        <p>Beautiful purple flowers.</p>
+        <button onclick="alert('Lavender has a lovely fragrance!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Sunflowers</h2>
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500" alt="Sunflowers">
+        <p>Bright and cheerful flowers.</p>
+        <button onclick="alert('Sunflowers love the sunshine!')">Learn More</button>
+    </div>
+
+    <div class="flower">
+        <h2>Orchids</h2>
+        <img src="https://images.unsplash.com/photo-1566907225472-5146f6c6d6f1?w=500" alt="Orchids">
+        <p>Elegant and exotic flowers.</p>
+        <button onclick="alert('Orchids are elegant flowers!')">Learn More</button>
+    </div>
